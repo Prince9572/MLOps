@@ -1,0 +1,16 @@
+age,salary,experience,department,performance_score
+25,45000,2,Engineering,78
+30,65000,5,Marketing,85
+35,80000,10,Engineering,92
+28,52000,3,HR,70
+42,95000,15,Engineering,88
+22,38000,1,Marketing,65
+38,75000,12,HR,80
+31,60000,6,Engineering,76
+45,110000,20,Management,95
+27,48000,3,Marketing,72
+33,70000,8,Engineering,83
+29,55000,4,HR,68
+40,88000,14,Management,90
+26,42000,2,Marketing,62
+36,78000,11,Engineering,87
